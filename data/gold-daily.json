@@ -6,7 +6,7 @@
   "unit": "per_gram",
   "timezone": "Asia/Kolkata",
   "note": "Values are per gram, the unit the source publishes; the UI displays per 10 g. Readings from 2026-09-15 onward come from the daily job. 2026-09-07..14 were backfilled from GoodReturns' Hyderabad 10-day table, which quotes the same city-wide rate — it agrees with Kalyan to the rupee on both overlapping days. No source publishes Hyderabad daily history beyond ~10 days.",
-  "updatedAt": "2026-12-16T00:36:40.625Z",
+  "updatedAt": "2026-12-16T15:32:10.374Z",
   "readings": [
     { "date": "2026-09-07", "k22": 14130, "k24": 15415 },
     { "date": "2026-09-08", "k22": 14240, "k24": 15535 },
@@ -108,6 +108,6 @@
     { "date": "2026-12-13", "k22": 11865, "k24": 12944 },
     { "date": "2026-12-14", "k22": 11865, "k24": 12944 },
     { "date": "2026-12-15", "k22": 11775, "k24": 12845 },
-    { "date": "2026-12-16", "k22": 11725, "k24": 12791 }
+    { "date": "2026-12-16", "k22": 11710, "k24": 12775 }
   ]
 }
